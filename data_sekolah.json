@@ -1,0 +1,16 @@
+[
+    {
+        "id": "2",
+        "nama": "SMPN 21 Semarang",
+        "alamat": "Jl. Gaharu",
+        "siswa": 450,
+        "status": "Terkirim"
+    },
+    {
+        "id": "6971b919ecee8",
+        "nama": "SMKN 10 Semarang",
+        "alamat": "JL. Krokosono NO.75",
+        "siswa": 1900,
+        "status": "Terkirim"
+    }
+]
